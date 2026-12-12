@@ -1,0 +1,32 @@
+name: Archive shared itinerary
+on:
+  schedule:
+    - cron: '2-59/5 * * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/archive.yml'
+      - 'archive.cjs'
+      - 'feed.js'
+permissions:
+  contents: write
+concurrency: hokkaido-archive
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node archive.cjs
+      - name: Save shared records
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add trip-data.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive shared travel records"
+            git push origin HEAD:main
+          fi
