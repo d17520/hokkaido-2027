@@ -16,21 +16,7 @@ label{display:block;margin-bottom:12px}textarea{min-height:34vh;resize:vertical}
 <header><small>HOKKAIDO · 2027</small><nav><a href="./">旅行首頁</a><a href="notes.html">備忘錄</a><a href="split.html">分帳</a><a href="stays.html">住宿</a></nav></header>
 <main>
 <h1 id="heading"></h1>
-<small>持有連結就能讀寫三人的備忘錄與帳目。請勿公開連結。加密資料會送至公開 Nostr 中繼站，可能被清除，請保留本機資料。</small><section>
-<strong id="roomLabel"></strong>
-<div id="sync" role="status">準備同步中…</div>
-<p style="font-size:15px">三支手機的旅程碼要相同。一般網址只會開啟這台裝置上次使用的旅程。</p>
-<div style="display:flex;flex-wrap:wrap;gap:8px">
-<button id="invite">複製旅程邀請連結</button>
-<button id="join" class="alt">加入已有旅程</button>
-</div>
-<p id="info" role="status" style="margin-top:10px"></p>
-<details><summary>看不到資料？同步與切換旅程</summary>
-<p>在有資料的手機複製邀請連結。其他手機在常用的 Safari 或 Chrome 按「加入已有旅程」，貼上整條連結。旅程碼只供比對，不能用來加入。</p>
-<p>加入後保留原旅程，資料不會合併。同一筆以最後修改為準。請勿清除瀏覽器資料。</p>
-<button id="retry" class="alt">重新同步此旅程</button>
-<div id="rooms"></div>
-</details></section><small></small>
+<section><strong>公開共用旅程</strong><div id="sync" role="status">讀取中…</div><small>任何人都能查看與修改。資料會公開傳送至中繼站，並由 GitHub 定期存檔。刪除後仍可能保留歷史。請勿輸入個資、訂房密碼或私人文件。</small><details style="margin-top:12px"><summary>從這台裝置匯入舊旅程</summary><div id="imports"></div></details></section>
 <section><details id="settings"><summary>修改三位旅伴的名字</summary><form id="names"><div class="row"></div><button>儲存名字</button></form></details><output id="status" role="status"></output></section>
 <div id="memo" hidden><section><div class="row" id="tabs"></div><h2 id="owner" style="margin-top:20px"></h2><textarea aria-labelledby="owner" id="note" placeholder="記下想買的伴手禮、餐廳或行前提醒…"></textarea><output id="saved" role="status"></output></section></div>
 <div id="ledger" hidden>
@@ -45,5 +31,5 @@ label{display:block;margin-bottom:12px}textarea{min-height:34vh;resize:vertical}
 </form></section>
 <section><h2>結算 · 誰要給誰</h2><div id="result" aria-live="polite"></div></section>
 <section><h2 id="count"></h2><div id="historyList"></div></section></div>
-</main><script src="nostr.js"></script><script src="sync.js?v=2"></script><script src="travel.js"></script></html>
+</main><script src="nostr.js"></script><script src="feed.js"></script><script src="public.js"></script><script src="travel.js"></script></html>
 
