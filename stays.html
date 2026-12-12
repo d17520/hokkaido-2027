@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>住宿清單｜北海道 2027</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef4f6;color:#173c50;font:16px/1.65 system-ui,sans-serif}
+header{background:#173c50;color:white;padding:25px max(16px,calc(50% - 370px))}
+nav,.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}nav{margin-top:18px}a{color:#d3e8f0;text-decoration:none;padding:6px 10px}a[aria-current]{background:white;color:#173c50;border-radius:9px}
+main{max-width:772px;margin:auto;padding:16px}section{background:white;border-radius:16px;padding:clamp(16px,4vw,28px);margin:14px 0;box-shadow:0 3px 16px #193c500b}
+h1,h2,p{margin:0 0 12px}h2{font-size:20px}small,output{color:#496875}header small{color:#badce7;letter-spacing:2px}
+input,select,textarea,button{font:inherit;color:inherit;border:1px solid #bed2db;padding:9px;border-radius:10px;background:white;min-width:0}input:not([type=checkbox]),select,textarea{width:100%}
+button{cursor:pointer;background:#176780;color:white;border:none;padding:10px 16px}button.alt,.chip{background:#e7f1f5;color:#17516b}button[aria-pressed=true],.chip:has(:checked){background:#176780;color:white}
+.row>*{flex:1;min-width:0;overflow-wrap:anywhere}.chip{border-radius:10px;padding:10px 4px;text-align:center}input[type=checkbox]{accent-color:#173c50}
+label{display:block;margin-bottom:12px}textarea{min-height:34vh;resize:vertical}summary{cursor:pointer;font-weight:bold;margin-bottom:12px}
+.entry{border-top:1px solid #dce7eb;padding:14px 0;overflow-wrap:anywhere}.entry button{margin:6px 8px 0 0;padding:5px 14px}strong{color:#116a61}#result p{padding:10px;background:#edf8f4;border-radius:10px}
+nav{gap:2px}nav a{padding:6px 8px}section a{display:inline-block;color:#176780;padding:6px 12px;background:#e7f1f5;border-radius:8px;margin:4px 5px 4px 0}
+textarea{min-height:100px}input{background:white}section{overflow-wrap:anywhere}
+.stay{border-left:5px solid #217e88}.stay h2{margin:6px 0}.stay p{margin:4px 0 10px}.stay button{margin:10px 8px 0 0}
+#hint{display:block;color:#885715;margin-bottom:12px}#sync{margin-bottom:8px}#list:empty:after{content:'還沒有住宿，貼上第一個房源連結吧。'}
+</style>
+<header><small>HOKKAIDO · 2027</small><nav><a href="./">旅行首頁</a><a href="notes.html">備忘錄</a><a href="split.html">分帳</a><a href="stays.html" aria-current="page">住宿</a></nav></header>
+<main>
+<h1>住宿清單</h1>
+<small>持有連結就能讀寫三人的住宿、備忘錄與帳目。請勿公開連結。加密資料會送至公開 Nostr 中繼站，可能被清除，請保留本機資料。</small><section><div id="sync">準備同步中…</div><button id="invite">複製旅程邀請連結</button><p id="info"></p><small>第一支手機複製連結，另兩支用同一連結加入。請先等同步完成再編輯，同一筆以最後修改為準。</small></section><small></small>
+<section id="editor">
+<h2 id="mode">新增住宿</h2>
+<form id="form">
+<label>Booking.com 或 Airbnb 房源連結
+<input id="url" required type="url" autocomplete="off" placeholder="https://…" maxlength="8000"></label>
+<small>自動讀取網址內的入住、退房日期。只將公開房源路徑交給 Microlink，或用網址內的飯店名查詢 Photon 地圖。請勿貼上訂單管理連結。</small>
+<output id="hint" role="status"></output>
+<details id="extra"><summary>從訂房文字補填名稱、日期與地址</summary>
+<textarea id="raw" aria-label="訂房文字" placeholder="飯店名稱：札幌飯店&#10;入住：2027年1月18日&#10;退房：2027年1月23日&#10;地址：北海道札幌市…"></textarea>
+<small>只在本機解析，不儲存原文。儲存前請核對下方欄位。</small></details>
+<div class="row"><label>入住<input id="arrival" type="date"></label><label>退房<input id="departure" type="date"></label></div>
+<label>住宿名稱<input id="hotel" maxlength="200" required pattern=".*\S.*" placeholder="請核對或補上名稱"></label>
+<label>地址<input id="address" maxlength="350" placeholder="未公開時可先留空"></label>
+<p id="preview"></p>
+<button id="submit">加入清單</button> <button class="alt" type="button" id="cancel">清空</button>
+</form></section>
+<h2>已收藏住宿</h2><div id="list"></div>
+<small>地圖比對資料 © <a style="color:#176780" href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · Photon</small>
+</main><script src="nostr.js"></script><script src="sync.js"></script><script src="stays.js"></script></html>
