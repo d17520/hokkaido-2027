@@ -35,8 +35,16 @@ textarea{min-height:100px}input{background:white}section{overflow-wrap:anywhere}
 <label>住宿名稱<input id="hotel" maxlength="200" required pattern=".*\S.*" placeholder="請核對或補上名稱"></label>
 <label>地址<input id="address" maxlength="350" placeholder="未公開時可先留空"></label>
 <p id="preview"></p>
+<h3>住宿報價 · 3 位成人</h3>
+<small>查價會帶入入住與退房日期，Booking 預設 1 間房。網站不會自動更新平台即時房價，請核對稅費與取消條件。</small>
+<label>貼上報價文字，自動辨識金額<textarea id="quoteText" placeholder="例如：5 晚總價 NT$ 18,000" style="min-height:66px"></textarea></label>
+<output id="priceHint" role="status"></output>
+<div class="row"><label>幣別<select id="unit"><option>JPY</option><option>TWD</option></select></label><label>計價<select id="basis"><option value="total">總價</option><option value="night">每晚</option></select></label></div>
+<label>金額（選填）<input id="price" type="number" inputmode="numeric" min="1" max="999999999" step="1"></label>
+<p><strong id="summaryRate"></strong></p>
+<small>只儲存上方欄位，不儲存報價原文。請勿填入私人住址、房號或密碼。</small><p></p>
 <button id="submit">加入清單</button> <button class="alt" type="button" id="cancel">清空</button>
 </form></section>
 <h2>已收藏住宿</h2><div id="list"></div>
 <small>地圖比對資料 © <a style="color:#176780" href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · Photon</small>
-</main><script src="nostr.js"></script><script src="feed.js"></script><script src="public.js"></script><script src="stays.js"></script></html>
+</main><script src="nostr.js"></script><script src="feed.js?v=3"></script><script src="public.js"></script><script src="stays.js?v=3"></script></html>

@@ -24,6 +24,7 @@ function clean(x){
    }else{
     if(!textOK(d.hotel,200)||!textOK(d.address,350)||!textOK(d.url,2048)||!/^https:\/\/[\w.-]+\/[\w%.\/-]+$/.test(d.url)||![d.arrival,d.departure].every(a=>textOK(a,10)))return
     const {hotel,address,url,arrival,departure}=d;data={hotel,address,url,arrival,departure}
+    if(Number.isInteger(d.price)&&d.price>0&&d.price<=999999999&&['JPY','TWD'].includes(d.unit)&&['night','total'].includes(d.basis))Object.assign(data,{price:d.price,unit:d.unit,basis:d.basis})
    }
   }
  }else return
