@@ -1,86 +1,152 @@
 [
   {
     "id": "name0",
-    "t": 1797089908917,
+    "t": 1797092020573,
     "source": "2f60b733b3a97a9a",
     "data": "吳泰璇"
   },
   {
     "id": "name1",
-    "t": 1797089908929,
+    "t": 1797092020585,
     "source": "2f60b733b3a97a9a",
     "data": "黃姿榕"
   },
   {
     "id": "name2",
-    "t": 1797089908926,
+    "t": 1797092020582,
     "source": "2f60b733b3a97a9a",
     "data": "楊佳叡"
   },
   {
     "id": "note0",
-    "t": 1797089908928,
+    "t": 1797092879247,
     "source": "2f60b733b3a97a9a",
-    "data": "Yodobashi \n寺內弓具店"
+    "data": "Yodobashi \n寺內弓具店\n滑雪日票(https://japanskis.com/group-lesson?gad_source=1&gad_campaignid=24520560679&gclid=CjwKCAiA_vPYBhA4EiwAiexW8qEtOK9geaUoG8iNs-KurbfPkwM3SslZhqn1jPFBsIdTzx4B_AXrYhoCyPEQAvD_BwE)"
   },
   {
     "id": "stay03985f9bb7f6bee21c9816c6",
-    "t": 1797089908922,
+    "t": 1797092336030,
     "source": "2f60b733b3a97a9a",
     "data": {
       "hotel": "Fukuihotel",
-      "address": "",
+      "address": "北海道帯広市西1条南11-19",
       "url": "https://www.booking.com/hotel/jp/fukuihotel.zh-tw.html",
       "arrival": "2027-01-16",
-      "departure": "2027-01-17"
+      "departure": "2027-01-17",
+      "price": 7718,
+      "unit": "TWD",
+      "basis": "total"
+    }
+  },
+  {
+    "id": "stay1af31979d01c629ad15ed68c",
+    "t": 1797140267573,
+    "source": "427adcb8f007b173",
+    "data": {
+      "hotel": "Experience Sapporo",
+      "address": "",
+      "url": "https://www.booking.com/hotel/jp/experience-sapporo.zh-tw.html",
+      "arrival": "2027-01-18",
+      "departure": "2027-01-23",
+      "price": 9911,
+      "unit": "TWD",
+      "basis": "total"
     }
   },
   {
     "id": "stay40b128e9c248b4b05ff61994",
-    "t": 1797089908923,
+    "t": 1797092262670,
     "source": "2f60b733b3a97a9a",
     "data": {
       "hotel": "札幌市中心／Tower2LDK／薄野徒步可達／3 人同一價格*Wi-Fi",
       "address": "",
       "url": "https://www.airbnb.com/rooms/833901357442919617",
       "arrival": "2027-01-18",
-      "departure": "2027-01-23"
+      "departure": "2027-01-23",
+      "price": 21702,
+      "unit": "TWD",
+      "basis": "total"
+    }
+  },
+  {
+    "id": "stay4281d99c798196c262a9bb0b",
+    "t": 1797092426506,
+    "source": "2f60b733b3a97a9a",
+    "data": {
+      "hotel": "登別湯本溫泉飯店Yumoto Noboribetsu",
+      "address": "29番地 Noboribetsuonsencho, Noboribetsu, Hokkaido 059-0551日本",
+      "url": "https://www.booking.com/hotel/jp/yumoto-noboribetsu.zh-tw.html",
+      "arrival": "2027-01-17",
+      "departure": "2027-01-18",
+      "price": 4363,
+      "unit": "TWD",
+      "basis": "total"
+    }
+  },
+  {
+    "id": "stay455839aa1b965a0cc532de18",
+    "t": 1797092513890,
+    "source": "2f60b733b3a97a9a",
+    "data": {
+      "hotel": "登別麻火若巴酒店",
+      "address": "65 Noboribetsuonsencho, Noboribetsu, Hokkaido 059-0551日本",
+      "url": "https://www.booking.com/hotel/jp/h-mahoroba.zh-tw.html",
+      "arrival": "2027-01-17",
+      "departure": "2027-01-18",
+      "price": 13306,
+      "unit": "TWD",
+      "basis": "night"
     }
   },
   {
     "id": "stay84882d03a983ea5cef9c055d",
-    "t": 1797089908920,
+    "t": 1797092535442,
     "source": "2f60b733b3a97a9a",
     "data": {
       "hotel": "Sparkle",
-      "address": "",
+      "address": "北海道札幌市中央区南6条西26丁目4-10 サンコート円山ガーデンヒルズ",
       "url": "https://www.booking.com/hotel/jp/sparkle.zh-tw.html",
       "arrival": "2027-01-18",
-      "departure": "2027-01-23"
+      "departure": "2027-01-23",
+      "price": 13032,
+      "unit": "TWD",
+      "basis": "total"
     }
   },
   {
     "id": "stayc7013ecd9cb295dd8aebce08",
-    "t": 1797089908913,
+    "t": 1797092370177,
     "source": "2f60b733b3a97a9a",
     "data": {
       "hotel": "Dormy Inn Obihiro",
-      "address": "",
+      "address": "北海道帯広市西2条南9-11-1",
       "url": "https://www.booking.com/hotel/jp/dormy-inn-obihiro.zh-tw.html",
       "arrival": "2027-01-16",
-      "departure": "2027-01-17"
+      "departure": "2027-01-17",
+      "price": 4419,
+      "unit": "TWD",
+      "basis": "total"
+    }
+  },
+  {
+    "id": "stayce15b4fa481f682c3afee00e",
+    "t": 1797139695093,
+    "source": "427adcb8f007b173",
+    "data": {
+      "hotel": "Rental unit in Sapporo · ★5.0 · 1 bedroom · 4 beds · 1 bath",
+      "address": "",
+      "url": "https://www.airbnb.com/rooms/1375775649298336171",
+      "arrival": "2027-01-18",
+      "departure": "2027-01-23",
+      "price": 14268,
+      "unit": "TWD",
+      "basis": "total"
     }
   },
   {
     "id": "stayf700f7b235956a81d70b3f48",
-    "t": 1797089908925,
+    "t": 1797092375912,
     "source": "2f60b733b3a97a9a",
-    "data": {
-      "hotel": "Grand Toya",
-      "address": "",
-      "url": "https://www.booking.com/hotel/jp/grand-toya.zh-tw.html",
-      "arrival": "2027-01-17",
-      "departure": "2027-01-18"
-    }
+    "data": null
   }
 ]
